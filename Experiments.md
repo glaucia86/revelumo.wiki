@@ -20,6 +20,6 @@ Investigations answer bounded questions. They do not automatically select depend
 
 Every report should identify the question, source revision, environment, input provenance/license, commands, observed results, limitations and next decision. Distinguish synthetic fixtures from real-world coverage and observation from guarantees.
 
-This first Wiki rollout is additive. All original reports, scripts, logs and manifests remain in the repository. Reviewed Wiki summaries link to immutable source commits. No historical evidence has been removed, and contracts/ADRs remain next to the code.
+The [full RawTherapee report](RawTherapee-CLI-original-report) is archived here in its original Portuguese, alongside the reviewed English summary. Its text was verified against the immutable source before replacing the repository report with a compatibility index. Existing repository paths and section anchors remain navigable; the full original is also preserved in Git history. Scripts, logs, manifests, licensing evidence, contracts and ADRs remain next to the code. No new experiment or product integration is implied by this documentation move.
 
 [[Home]] · [[Roadmap]]
