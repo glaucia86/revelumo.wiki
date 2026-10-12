@@ -1,0 +1,3 @@
+**Revelumo · Photography comes first.**
+
+Development preview. [Issues](https://github.com/glaucia86/revelumo/issues) track current work; contracts, tests and licenses remain in the [repository](https://github.com/glaucia86/revelumo). Historical reports apply to their recorded revision and environment. Initial Wiki edition reviewed 12 October 2026. [Contribute](https://github.com/glaucia86/revelumo/blob/main/CONTRIBUTING.md).
