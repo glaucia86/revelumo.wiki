@@ -25,4 +25,4 @@ Issues track current work and dependencies. Contracts, ADRs, tests, licenses and
 
 Revelumo is MIT-licensed. Third-party components retain their own terms; the RawTherapee experiment does not make RawTherapee a product dependency. See [LICENSE](https://github.com/glaucia86/revelumo/blob/main/LICENSE) and [third-party notices](https://github.com/glaucia86/revelumo/blob/main/THIRD_PARTY_NOTICES.md).
 
-Reviewed 12 October 2026. Initial Wiki rollout preserves every repository document and experiment artifact.
+Reviewed 12 October 2026. The [full historical RawTherapee report](RawTherapee-CLI-original-report) is archived in its original Portuguese; its reviewed summary is in English. Repository paths and section anchors remain available, and scripts, logs, manifests, licenses and engineering documents stay versioned with the code.
