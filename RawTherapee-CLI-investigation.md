@@ -8,7 +8,8 @@
 - Immutable source revision: f6dd8fd5ffc28b6d94162b71bb8c8d8ba2cbbdf7.
 - [Original full report](https://github.com/glaucia86/revelumo/blob/f6dd8fd5ffc28b6d94162b71bb8c8d8ba2cbbdf7/evidence/rawtherapee-cli-windows/report.md), retained unchanged.
 - [Input manifest and license evidence](https://github.com/glaucia86/revelumo/blob/f6dd8fd5ffc28b6d94162b71bb8c8d8ba2cbbdf7/evidence/rawtherapee-cli-windows/manifest.json).
-- Summary reviewed 12 October 2026. No source files were moved or removed.
+- [Full historical report in the Wiki](RawTherapee-CLI-original-report), archived in Portuguese on 12 October 2026 with evidence links pinned to the source revision.
+- Summary reviewed 12 October 2026. Scripts, logs, manifests and licensing evidence remain in the repository; the original report also remains accessible through Git history.
 
 ## Scope and environment
 
